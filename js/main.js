@@ -63,7 +63,7 @@ var LAUNCHED = true;
     'new.li2': 'Flux lee tus documentos y rellena el piso, la hipoteca y el inquilino por ti (Premium). Tú revisas cada dato.',
     'new.li3': 'La renta del alquiler se propone sola cada mes y guarda sus subidas.',
     'new.li4': 'Importa movimientos desde capturas de la app de tu banco.',
-    'new.note': 'Ya disponible en Android. En iPhone llega con la próxima actualización.',
+    'new.note': 'Disponible en Android y en iPhone.',
 
     'video.eyebrow': 'En 2 minutos',
     'video.title': 'Mira SmartFlow por dentro',
@@ -273,7 +273,7 @@ var LAUNCHED = true;
     'faq.q4': '¿Y si cambio de móvil?',
     'faq.a4': 'Exportas la copia de seguridad en JSON desde el móvil viejo y la restauras en el nuevo. El fichero es tuyo: lo guardas donde quieras y nosotros no tenemos acceso a él.',
     'faq.q5': '¿Está en iPhone?',
-    'faq.a5': 'Sí, está en la App Store desde noviembre de 2026, con el widget para la pantalla de inicio y Face ID. Necesita iOS 15 o superior (el widget, iOS 17). Las novedades de la 1.3 llegan primero a Android; a iPhone, con la próxima actualización.',
+    'faq.a5': 'Sí, está en la App Store con las mismas funciones que en Android, el widget para la pantalla de inicio, Face ID y, desde iOS 16, Siri para apuntar gastos. Necesita iOS 15 o superior (el widget, iOS 17).',
     'faq.q6': '¿Quién hay detrás?',
     'faq.a6': 'Una persona. SmartFlow es parte de la saga SmartBalance y se desarrolla de forma independiente, sin inversores que quieran rentabilizar tus datos.',
 
@@ -318,7 +318,7 @@ var LAUNCHED = true;
     'new.li2': 'Flux llegeix els teus documents i omple el pis, la hipoteca i el llogater per tu (Premium). Tu revises cada dada.',
     'new.li3': 'La renda del lloguer es proposa sola cada mes i en guarda les pujades.',
     'new.li4': 'Importa moviments des de captures de l’app del teu banc.',
-    'new.note': 'Ja disponible a Android. A l’iPhone arriba amb la propera actualització.',
+    'new.note': 'Disponible a Android i a l’iPhone.',
 
     'video.eyebrow': 'En 2 minuts',
     'video.title': 'Mira SmartFlow per dins',
@@ -528,7 +528,7 @@ var LAUNCHED = true;
     'faq.q4': 'I si canvio de mòbil?',
     'faq.a4': 'Exportes la còpia de seguretat en JSON des del mòbil vell i la restaures al nou. El fitxer és teu: el guardes on vulguis i nosaltres no hi tenim accés.',
     'faq.q5': 'Està a l’iPhone?',
-    'faq.a5': 'Sí, és a l’App Store des del novembre de 2026, amb el giny per a la pantalla d’inici i Face ID. Necessita iOS 15 o superior (el giny, iOS 17). Les novetats de la 1.3 arriben primer a Android; a l’iPhone, amb la propera actualització.',
+    'faq.a5': 'Sí, és a l’App Store amb les mateixes funcions que a Android, el giny per a la pantalla d’inici, Face ID i, des d’iOS 16, Siri per apuntar despeses. Necessita iOS 15 o superior (el giny, iOS 17).',
     'faq.q6': 'Qui hi ha al darrere?',
     'faq.a6': 'Una persona. SmartFlow forma part de la saga SmartBalance i es desenvolupa de manera independent, sense inversors que vulguin rendibilitzar les teves dades.',
 
@@ -573,7 +573,7 @@ var LAUNCHED = true;
     'new.li2': 'Flux reads your documents and fills in the property, mortgage and tenant for you (Premium). You review every field.',
     'new.li3': 'Rent is suggested every month and keeps its increases.',
     'new.li4': 'Import transactions from screenshots of your banking app.',
-    'new.note': 'Available now on Android. Coming to iPhone with the next update.',
+    'new.note': 'Available on Android and iPhone.',
 
     'video.eyebrow': 'In 2 minutes',
     'video.title': 'Take a look inside SmartFlow',
@@ -783,7 +783,7 @@ var LAUNCHED = true;
     'faq.q4': 'What if I change phones?',
     'faq.a4': 'You export the JSON backup from the old phone and restore it on the new one. The file is yours: you keep it wherever you like and we have no access to it.',
     'faq.q5': 'Is there an iPhone version?',
-    'faq.a5': 'Yes, it has been on the App Store since November 2026, with a Home Screen widget and Face ID. It needs iOS 15 or later (iOS 17 for the widget). The 1.3 features reach Android first; iPhone gets them with the next update.',
+    'faq.a5': 'Yes, it’s on the App Store with the same features as on Android, a Home Screen widget, Face ID and, from iOS 16, Siri to log expenses. It needs iOS 15 or later (iOS 17 for the widget).',
     'faq.q6': 'Who is behind it?',
     'faq.a6': 'One person. SmartFlow is part of the SmartBalance family and is developed independently, with no investors looking to monetize your data.',
 
